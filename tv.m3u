@@ -177,3 +177,11 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_ott.mpd
 #EXTINF:-1 tvg-id="astro144" tvg-name="History HD" group-title="Knowledge/Documentary" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://linear-poster.astro.com.my/prod/logo/History_2022_v1.png",History HD
 https://freem3u.xyz/api/live/play.m3u8?vid=9856
 
+#EXTINF:-1 tvg-id="History" tvg-name="History HD" group-title="Knowledge/Documentary" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://linear-poster.astro.com.my/prod/logo/History_2022_v1.png",History HD (rasmi)
+#KODIPROP:inputstream.adaptive.license_key=3feecc36930732cbb69306dc687c6f10:3458265f7530bf1fef204ca8cb4689db
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"NFgmX3Uwvx/vIEyoy0aJ2w", "kid":"P+7MNpMHMsu2kwbcaHxvEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=com.genuine.leone
+https://linearjitp-playback.astro.com.my/dash-wv/linear/604/default_ott.mpd
