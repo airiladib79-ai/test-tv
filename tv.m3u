@@ -91,7 +91,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_ott.mpd
 #EXTVLCOPT:http-user-agent=com.genuine.leone
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_ott.mpd
 
-#EXTINF:-1 tvg-id="AstroShowtime" group-title="Movies" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroShowtime.png",411 Astro Showtime
+#EXTINF:-1 tvg-id="astro604" group-title="Movies" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroShowtime.png",411 Astro Showtime
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -99,7 +99,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_ott.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd
 
-#EXTINF:-1 tvg-id="AstroFAMTime" group-title="Movies" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png",412 Astro FAM Time
+#EXTINF:-1 tvg-id="astro603" group-title="Movies" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg" tvg-logo="https://linear-poster.astro.com.my/prod/logo/AstroFAMTime_2026.png",412 Astro FAM Time
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -261,7 +261,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_ott.mpd
 #EXTINF:-1 tvg-id="astro144" tvg-name="History HD" group-title="Knowledge/Documentary" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://linear-poster.astro.com.my/prod/logo/History_2022_v1.png",History HD
 https://freem3u.xyz/api/live/play.m3u8?vid=9856
 
-#EXTINF:-1 tvg-id="History" tvg-name="History HD" group-title="Knowledge/Documentary" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://linear-poster.astro.com.my/prod/logo/History_2022_v1.png",History HD (rasmi)
+#EXTINF:-1 tvg-id="astro144" tvg-name="History HD" group-title="Knowledge/Documentary" group-logo="https://i.postimg.cc/4yKdtFV5/IMG-20260904-131327-550.jpg"  tvg-logo="https://linear-poster.astro.com.my/prod/logo/History_2022_v1.png",History HD (rasmi)
 #KODIPROP:inputstream.adaptive.license_key=3feecc36930732cbb69306dc687c6f10:3458265f7530bf1fef204ca8cb4689db
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
